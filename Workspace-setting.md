@@ -27,3 +27,9 @@ ScreenPrinting=false
 ```
 tail -f LogFileName.log
 ```
+
+### Log tag list
+
+```
+Asset, BattleNet, Ben, Bob, Brian, Cameron, Derek, FaceDownCard, HealthyGaming, Jay, Kyle, LoadingFile, Mike, Net, Packets, Packet, Power, Rachelle, Sound
+```
