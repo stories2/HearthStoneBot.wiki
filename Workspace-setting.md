@@ -33,3 +33,7 @@ tail -f LogFileName.log
 ```
 Asset, BattleNet, Ben, Bob, Brian, Cameron, Derek, FaceDownCard, HealthyGaming, Jay, Kyle, LoadingFile, Mike, Net, Packets, Packet, Power, Rachelle, Sound
 ```
+
+### Reference
+
+(How to see hearthstone log)[https://www.reddit.com/r/hearthstone/comments/268fkk/simple_hearthstone_logging_see_your_complete_play/]
