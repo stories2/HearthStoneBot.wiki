@@ -21,4 +21,10 @@ ScreenPrinting=false
 ```
 
 - Run hearthstone.
+
+### Realtime log monitoring
+```
+tail -f LogFileName.log
+```
+
 - Check log files at `~/Library/Preferences/Blizzard/Hearthstone/Logs/`
