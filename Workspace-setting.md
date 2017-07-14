@@ -1,4 +1,4 @@
-# Setting Guide
+# Game system setting guide
 
 ## MAC
 
