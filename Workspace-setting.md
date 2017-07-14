@@ -36,4 +36,4 @@ Asset, BattleNet, Ben, Bob, Brian, Cameron, Derek, FaceDownCard, HealthyGaming, 
 
 ### Reference
 
-(How to see hearthstone log)[https://www.reddit.com/r/hearthstone/comments/268fkk/simple_hearthstone_logging_see_your_complete_play/]
+[How to see hearthstone log](https://www.reddit.com/r/hearthstone/comments/268fkk/simple_hearthstone_logging_see_your_complete_play/)
