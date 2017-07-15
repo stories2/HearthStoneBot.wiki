@@ -57,3 +57,29 @@
 ### CardID
 
 - Card detail info name.
+
+### Tags
+
+#### ATK
+
+- Attacking damage scale.
+
+#### COST
+
+- Card required cost scale.
+
+#### ZONE
+
+- Card place status.
+
+#### CONTROLLER
+
+- Whose card owner is.
+
+#### ENTITY_ID 
+
+- In game card primary id.
+
+#### HEALTH 
+
+- Card health.
