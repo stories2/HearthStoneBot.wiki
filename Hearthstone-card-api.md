@@ -9,4 +9,4 @@
 
 ### Reference
 
-(How to use hearthstone api)[https://market.mashape.com/omgvamp/hearthstone]
+[How to use hearthstone api](https://market.mashape.com/omgvamp/hearthstone)
