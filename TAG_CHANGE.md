@@ -23,4 +23,6 @@ Give up, lose, win game detect.
 
 -------------------------------------------
 
-##
+## NUM_TURNS_IN_PLAY
+
+## STEP
