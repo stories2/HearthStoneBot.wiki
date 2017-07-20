@@ -1,5 +1,7 @@
 # Tag Names
 
+-------------------------------------------
+
 ## PLAYSTATE
 
 Give up, lose, win game detect.
@@ -18,3 +20,7 @@ Give up, lose, win game detect.
 #### value
 
 - Value that based on tag.
+
+-------------------------------------------
+
+##
