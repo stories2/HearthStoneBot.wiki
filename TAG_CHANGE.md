@@ -39,6 +39,10 @@ Give up, lose, win game detect.
 2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() - BLOCK_END
 ```
 
+#### Entity
+
+- target object.
+
 -------------------------------------------
 
 ## STEP
@@ -74,5 +78,43 @@ INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: G
 INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_CLEANUP)
 INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_NEXT)
 INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_READY)
+.
+.
+.
+INFO:root:2017-07-20 12:28:53 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_COMBAT)
+.
+.
+.
+INFO:root:2017-07-20 12:28:53 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: FINAL_WRAPUP)
+INFO:root:2017-07-20 12:28:53 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: FINAL_GAMEOVER)
+INFO:root:2017-07-20 12:28:53 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_COMBAT)
+.
+.
+.
+INFO:root:2017-07-20 12:28:54 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: FINAL_WRAPUP)
+INFO:root:2017-07-20 12:28:54 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: FINAL_GAMEOVER)
 ```
 
+#### BEGIN_MULLIGAN
+
+- First of the game. (select first draw cards)
+
+#### MAIN_ACTION
+
+- Observing enemy play actions.
+
+#### MAIN_READY
+
+- Observing field cards status.
+
+#### MAIN_START
+
+- Select(Draw) my card from deck.
+
+#### MAIN_CLEANUP
+
+- End of spell card
+
+#### FINAL_GAMEOVER
+
+- End of game.
