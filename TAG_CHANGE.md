@@ -25,6 +25,20 @@ Give up, lose, win game detect.
 
 ## NUM_TURNS_IN_PLAY
 
+### Log
+
+```
+2017-07-20 12:18:09.037: [Power] GameState.DebugPrintPower() - BLOCK_START BlockType=TRIGGER Entity=그림자폭풍 EffectCardId= EffectIndex=1 Target=0
+2017-07-20 12:18:09.037: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=가로쉬 헬스크림 id=66 zone=PLAY zonePos=0 cardId=HERO_01 player=2] tag=NUM_TURNS_IN_PLAY value=1
+2017-07-20 12:18:09.037: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=방어도 증가! id=67 zone=PLAY zonePos=0 cardId=CS2_102 player=2] tag=NUM_TURNS_IN_PLAY value=1
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=안두인 린 id=64 zone=PLAY zonePos=0 cardId=HERO_09 player=1] tag=NUM_TURNS_IN_PLAY value=1
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=[name=하급 치유 id=65 zone=PLAY zonePos=0 cardId=CS1h_001 player=1] tag=NUM_TURNS_IN_PLAY value=1
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=그림자폭풍 tag=RESOURCES value=1
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=그림자폭풍 tag=NUM_CARDS_DRAWN_THIS_TURN value=0
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() -     TAG_CHANGE Entity=GameEntity tag=NEXT_STEP value=MAIN_START_TRIGGERS
+2017-07-20 12:18:09.038: [Power] GameState.DebugPrintPower() - BLOCK_END
+```
+
 -------------------------------------------
 
 ## STEP
