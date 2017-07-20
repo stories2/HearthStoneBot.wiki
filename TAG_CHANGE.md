@@ -1,24 +1,20 @@
-# Tag
+# Tag Names
 
 ## PLAYSTATE
 
 Give up, lose, win game detect.
 
-## Log
+### Log
 
 ```
 2017-07-15 11:42:34.804: [Power] GameState.DebugPrintPower() - TAG_CHANGE Entity=나부기 tag=PLAYSTATE value=LOST
 2017-07-15 11:42:34.804: [Power] GameState.DebugPrintPower() - TAG_CHANGE Entity=stories2 tag=PLAYSTATE value=WON
 ```
 
-### Entity
+#### Entity
 
 - Target object.
 
-### tag
-
-- Tag named of status.
-
-### value
+#### value
 
 - Value that based on tag.
