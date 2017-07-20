@@ -42,3 +42,37 @@ Give up, lose, win game detect.
 -------------------------------------------
 
 ## STEP
+
+### Log
+
+```
+INFO:root:2017-07-20 12:17:45 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: BEGIN_MULLIGAN)
+.
+.
+.
+INFO:root:2017-07-20 12:18:12 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_START_TRIGGERS)
+INFO:root:2017-07-20 12:18:12 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_START)
+INFO:root:2017-07-20 12:18:14 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_ACTION)
+INFO:root:2017-07-20 12:18:29 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_END)
+INFO:root:2017-07-20 12:18:29 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_CLEANUP)
+INFO:root:2017-07-20 12:18:29 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_NEXT)
+INFO:root:2017-07-20 12:18:29 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_READY)
+.
+.
+.
+INFO:root:2017-07-20 12:24:24 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_START_TRIGGERS)
+INFO:root:2017-07-20 12:24:24 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_START)
+.
+.
+.
+INFO:root:2017-07-20 12:24:25 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_ACTION)
+INFO:root:2017-07-20 12:24:35 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_COMBAT)
+INFO:root:2017-07-20 12:24:35 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_ACTION)
+INFO:root:2017-07-20 12:24:35 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_COMBAT)
+INFO:root:2017-07-20 12:24:36 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_ACTION)
+INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_END)
+INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_CLEANUP)
+INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_NEXT)
+INFO:root:2017-07-20 12:24:39 {TagChangeEntityObserver} [DetectTurns] (entity: GameEntity value: MAIN_READY)
+```
+
