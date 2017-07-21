@@ -20,6 +20,12 @@ First of game, select and drop cards.
 
 - Where is the card now?
 
+#### EX
+
+```
+HAND, DECK, PLAY, GRAVEYARD
+```
+
 ### cardId
 
 - Card unique name of id.
